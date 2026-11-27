@@ -4,6 +4,8 @@
 
 💻 유튜브 채널 관리 도우미
 
+<img width="845" alt="2026WebCapstone YouTool 소개 이미지" src="https://raw.githubusercontent.com/2026WebCapstone/.github/main/profile/assets/overview.png" />
+
 </div>
 
 # **📖 Table of Contents**
@@ -33,6 +35,8 @@
 # 메인 페이지
 
 연결한 유튜브 채널의 영상 목록과 반응 지표를 확인할 수 있습니다.
+
+![YouTool 메인 화면 예시](https://raw.githubusercontent.com/2026WebCapstone/.github/main/profile/assets/dashboard.png)
 
 # 댓글 분석 페이지
 
